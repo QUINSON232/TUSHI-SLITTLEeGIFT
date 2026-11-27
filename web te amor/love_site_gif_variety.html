@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>FOR MY LOVE, MY TUSHI 💖🌹♡</title>
+<style>
+.gif, .reaction, .option img, .option-kiss, .final-kiss { background: #fff0f5; }
+.option img { object-fit: cover; }
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+:root{--pink:#f6dce5;--rose:#bd718b;--ink:#503b43;--cream:#fffaf7;--muted:#987d86}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 15% 10%,#fff 0,transparent 28%),linear-gradient(135deg,#fff7f4,#f9e8ee 55%,#f4e6f3);font-family:'DM Sans',sans-serif;color:var(--ink);display:grid;place-items:center;padding:24px;overflow-x:hidden}
+body:before,body:after{content:'♡';position:fixed;color:#e9b9c9;opacity:.42;font-size:90px;z-index:-1}body:before{top:5%;left:5%;transform:rotate(-18deg)}body:after{bottom:4%;right:6%;font-size:120px;transform:rotate(14deg)}
+.shell{width:min(100%,560px);background:rgba(255,250,247,.88);border:1px solid rgba(255,255,255,.9);box-shadow:0 24px 70px rgba(137,83,105,.14);border-radius:30px;padding:clamp(22px,5vw,42px);text-align:center;backdrop-filter:blur(12px);position:relative}
+.kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--rose);font-weight:700}.heading{font-family:'Playfair Display',serif;font-size:clamp(30px,7vw,43px);line-height:1.12;margin:12px 0 9px}.sub{color:var(--muted);font-size:14px;line-height:1.65;margin:0 auto 22px;max-width:390px}
+.gif{width:clamp(130px,42vw,190px);height:clamp(112px,34vw,160px);object-fit:contain;display:block;margin:0 auto 15px;border-radius:18px}.reaction{width:126px;height:116px;object-fit:contain;margin:12px auto 0;display:none;animation:pop .3s ease}.reaction.show{display:block}@keyframes pop{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}
+.field{display:flex;gap:9px;margin:20px auto 0;max-width:390px}.field input{min-width:0;flex:1}.input{width:100%;border:1px solid #ead3dc;background:#fff;border-radius:15px;padding:15px 16px;font:inherit;color:var(--ink);outline:none;transition:.2s}.input:focus{border-color:var(--rose);box-shadow:0 0 0 4px #f6e3ea}
+.btn{border:0;border-radius:15px;background:var(--rose);color:#fff;padding:14px 20px;font:600 14px 'DM Sans';cursor:pointer;box-shadow:0 7px 16px #bd718b35;transition:transform .18s,filter .18s}.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}.btn:active{transform:scale(.98)}.error{min-height:22px;color:#b45e78;font-size:13px;margin:10px 0 0}.hidden{display:none!important}.question-count{font-size:12px;color:#b27b8e;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}.question{font-family:'Playfair Display',serif;font-size:clamp(25px,6vw,34px);margin:8px 0 18px}.answers{display:grid;gap:10px;max-width:390px;margin:18px auto 0}.answer-form{display:grid;gap:10px}.answer-form .btn{width:100%}.answer-note{font-size:12px;color:var(--muted);margin:0}.options{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}.option{background:#fff;border:1px solid #f0dce3;border-radius:18px;padding:10px 8px 13px;cursor:pointer;transition:.2s;color:var(--ink);font:600 13px 'DM Sans'}.option:hover{transform:translateY(-4px);box-shadow:0 12px 24px #a96d8220}.option img{width:100%;height:112px;object-fit:contain;border-radius:12px}.option span{display:block;margin-top:8px}.tiny{font-size:11px;color:#b18a97;margin-top:24px}.sparkle{position:absolute;right:24px;top:20px;color:#e7a9bd;font-size:20px}
+@media(max-width:430px){.field{flex-direction:column}.field .btn{width:100%}.options{gap:7px}.option{font-size:11px;padding:7px 5px}.option img{height:88px}}
+
+/* Adventure screens */
+.adventure{animation:screenIn .65s ease both;min-height:430px}
+@keyframes screenIn{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:none}}
+.letter-wrap{perspective:1000px;margin:22px auto;max-width:390px;cursor:pointer}
+.envelope{height:150px;position:relative;background:#e9b9c8;border-radius:12px;box-shadow:0 12px 25px #a96d8230;overflow:hidden}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(140deg,transparent 49%,#d994aa 50%),linear-gradient(220deg,transparent 49%,#d994aa 50%);clip-path:polygon(0 0,100% 0,50% 65%);z-index:2}
+.envelope:after{content:"♡";position:absolute;z-index:3;left:calc(50% - 18px);top:48px;font-size:35px;color:#fff}
+.envelope-flap{position:absolute;inset:0;background:#f3cbd6;clip-path:polygon(0 0,100% 0,50% 58%);transform-origin:top;transition:transform .9s;z-index:4}
+.letter{position:relative;background:#fffdf9;border:1px solid #f0dce3;border-radius:12px;padding:24px 22px;line-height:1.8;text-align:left;box-shadow:0 12px 28px #8c52601c;max-height:0;opacity:0;overflow:hidden;transform:translateY(50px);transition:max-height 1s,opacity .8s,transform 1s;padding-top:0;padding-bottom:0}
+.letter-wrap.open .envelope-flap{transform:rotateX(180deg)}
+.letter-wrap.open .letter{max-height:520px;opacity:1;transform:translateY(-26px);padding-top:24px;padding-bottom:24px}
+.letter p{margin:8px 0}.letter-sign{font-family:'Playfair Display',serif;font-size:21px;color:#b76582;text-align:right}
+.tap-note{font-size:12px;color:#a77d8b;margin-top:12px}
+.burning{animation:burnAway 1.35s forwards;pointer-events:none}
+@keyframes burnAway{0%{filter:none;opacity:1;transform:scale(1)}35%{filter:sepia(1) saturate(3) hue-rotate(-25deg);box-shadow:0 0 28px #ff7b36}100%{filter:brightness(2) sepia(1);opacity:0;transform:translateY(-35px) scale(.7);clip-path:inset(100% 0 0 0)}}
+.proposal-actions{display:flex;justify-content:center;gap:14px;position:relative;min-height:60px;margin-top:20px}
+.proposal-actions .btn{min-width:105px}
+.no-burn{animation:burnButton 1.3s forwards;pointer-events:none}
+@keyframes burnButton{0%{opacity:1;filter:none}40%{filter:sepia(1) saturate(4);box-shadow:0 0 20px #ff7b36}100%{opacity:0;transform:scale(.6) translateY(20px);filter:brightness(2)}}
+.plane-scene{height:190px;position:relative;overflow:hidden;margin:15px 0}
+.plane{font-size:54px;position:absolute;left:-70px;top:25px;animation:flyAcross 2.2s ease-out forwards}
+@keyframes flyAcross{0%{left:-70px;top:15px;transform:rotate(-8deg)}55%{top:5px}100%{left:calc(50% - 28px);top:25px;transform:rotate(0)}}
+.drop{font-size:48px;position:absolute;left:calc(50% - 24px);top:90px;opacity:0;cursor:pointer;animation:dropIn 1s 1.6s forwards}
+@keyframes dropIn{from{opacity:0;transform:translateY(-55px)}to{opacity:1;transform:translateY(0)}}
+.drop.wiggle{animation:wiggle .45s}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-15deg)}75%{transform:rotate(15deg)}}
+.wind-away{animation:windAway 1.4s forwards}
+@keyframes windAway{to{opacity:0;transform:translate(140px,-100px) rotate(18deg);filter:blur(3px)}}
+.bunny-button{border:0;background:transparent;cursor:pointer;display:block;margin:15px auto;font-size:76px;animation:bunnyBounce 1.3s infinite}
+@keyframes bunnyBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.rose-stage{height:230px;position:relative;overflow:hidden;margin:10px 0}
+.petal{position:absolute;top:-40px;font-size:25px;color:#d96b8d;animation:petalFall 5s linear infinite;cursor:pointer}
+@keyframes petalFall{to{transform:translateY(290px) rotate(400deg);opacity:.25}}
+.petal.special{top:48%;left:48%;font-size:34px;animation:petalFloat 2s ease-in-out infinite;z-index:3;text-shadow:0 3px 10px #bd718b55}
+@keyframes petalFloat{0%,100%{transform:translateY(-8px) rotate(-15deg)}50%{transform:translateY(8px) rotate(15deg)}}
+.runaway{position:relative;transition:left .18s,top .18s}
+.love-screen{overflow:hidden;min-height:460px;background:linear-gradient(145deg,#fff7f9,#fbe5ee)}
+.bunny-row{display:flex;justify-content:center;gap:18px;font-size:clamp(42px,10vw,70px);margin:20px 0}
+.bunny-row span{display:inline-block;animation:bunnyBounce 1.2s infinite}
+.bunny-row span:nth-child(2){animation-delay:.2s}.bunny-row span:nth-child(3){animation-delay:.4s}
+.love-title{font-family:'Playfair Display',serif;font-size:clamp(42px,10vw,68px);color:#c65e83;text-shadow:0 5px 0 #f6dce5;margin:14px 0;animation:lovePulse 1.5s infinite}
+@keyframes lovePulse{50%{transform:scale(1.06)}}
+.confetti{position:fixed;top:-30px;z-index:20;pointer-events:none;animation:confettiDrop 4s linear forwards}
+@keyframes confettiDrop{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+@media(max-width:430px){.proposal-actions{gap:8px}.letter{font-size:14px}}
+
+
+.option-kiss{
+  display:block;width:min(210px,62vw);height:145px;object-fit:cover;
+  margin:12px auto 18px;border-radius:20px;border:3px solid #f5d5e0;
+  box-shadow:0 8px 22px #b86c8526;animation:screenIn .8s ease both;
+}
+.mrs-title{
+  margin:2px 0 14px;font-family:'Playfair Display',serif;
+  color:#a94f72;font-size:clamp(27px,7vw,40px);
+  letter-spacing:2px;animation:lovePulse 1.6s infinite;
+}
+.final-kiss{
+  display:block;width:min(230px,68vw);height:155px;object-fit:cover;
+  margin:10px auto 20px;border-radius:22px;border:3px solid #f4cbd9;
+  box-shadow:0 10px 28px #b86c8530;
+}
+
+</style>
+</head>
+<body>
+<main class="shell">
+ <div class="sparkle">✧ ♡</div>
+ <section id="gate">
+  <div class="kicker">Secret for YOU!</div>
+  <h1 class="heading">Only for you.</h1>
+  <p class="sub">A little something made with love. You know the password, don't you? 🧸</p>
+  <img class="gif" src="https://media1.tenor.com/m/FqiOotV8C3gAAAAd/milk-and-mocha-bear-couple.gif" alt="A white and brown bear couple hugging" />
+  <form class="field" id="passwordForm">
+   <input class="input" id="password" type="password" placeholder="Enter our secret password…" autocomplete="off" aria-label="Password" />
+   <button class="btn" type="submit">Let me in ♡</button>
+  </form>
+  <img id="bearReaction" class="reaction" src="https://media.tenor.com/NexPoM-JeNEAAAAj/brown-cute-love-kiss.gif" alt="Bear reaction" />
+  <p id="passwordMessage" class="error" aria-live="polite"></p>
+ </section>
+ <section id="quiz" class="hidden">
+  <div class="kicker">our little memory lane</div>
+  <img class="gif" src="https://media.tenor.com/WK6wYXKMS4EAAAAj/hello-wave.gif" alt="Cute cartoon cats hugging" />
+  <div class="question-count" id="questionCount">Question 1</div>
+  <h2 class="question" id="questionText">When did we first meet?</h2>
+  <p class="sub" id="questionHint">Come on, Betu. You remember, right? ♡</p>
+  <form class="answers answer-form" id="answerForm">
+   <input class="input" id="typedAnswer" type="text" placeholder="Type your answer here…" autocomplete="off" aria-label="Your answer" required />
+   <button class="btn" type="submit">Submit answer ♡</button>
+   <p class="answer-note">No hints from Google, miss smarty-pants. 😼</p>
+  </form>
+  <img id="sadCat" class="reaction" src="https://media1.tenor.com/m/F40hevDcA7IAAAAd/happy-crying.gif" alt="A sad crying cartoon cat" />
+  <p id="answerMessage" class="error" aria-live="polite"></p>
+ </section>
+ <section id="choices" class="hidden">
+  <div class="kicker">one more little thing</div>
+  <h2 class="heading">Pick your adventure ♡</h2>
+  <p class="sub">Three choices. Choose wisely, cutie.</p>
+  <div class="options">
+   <button class="option" data-choice="1"><img src="https://media1.tenor.com/m/9hWwNerf-vgAAAAd/kiss.gif" alt="Cartoon cats kissing"><span>Option one</span></button>
+   <button class="option" data-choice="2"><img src="https://media1.tenor.com/m/2o076SAKH2MAAAAd/love-you.gif" alt="Cartoon cats cuddling"><span>Option two</span></button>
+   <button class="option" data-choice="3"><img src="https://media1.tenor.com/m/7LaPA18GJ6EAAAAd/cat-kiss.gif" alt="Cartoon cats sharing a kiss"><span>Option three</span></button>
+  </div>
+  <p class="tiny">Made for you, with a ridiculous amount of love ♡</p>
+ </section>
+
+ <section id="optionOne" class="hidden adventure">
+  <div class="kicker">a little something, just for you</div>
+  <img class="option-kiss" src="https://media1.tenor.com/m/xgxQSHEmWQwAAAAd/kiss-hug.gif" alt="Two cartoon cats cuddling and kissing">
+  <h2 class="heading">A letter for my favourite girl 💌</h2>
+  <p class="sub">Tap the envelope to open it. Take your time, sweetheart.</p>
+  <div class="letter-wrap" id="letterOne" role="button" tabindex="0" aria-label="Open the letter">
+   <div class="letter">
+    <p>My tushi💖🌹💋,</p>
+    <p>There are a thousand things I wish I could tell you, but the biggest one is how grateful I am that you came into my life. You make ordinary days feel special, and even the smallest moments with you mean the world to me.</p>
+    <p>If I could choose again, in every lifetime, I'd still look for you. Thank you for being my favourite person. 
+      Meri Jaanu, meri Billo❤️</p>
+    <p class="letter-sign">Forever yours ♡, -Kunal_@rora</p>
+   </div>
+   <div class="envelope"><div class="envelope-flap"></div></div>
+  </div>
+  <p class="tap-note" id="letterOneHint">Tap once to unfold the letter ♡</p>
+ </section>
+
+ <section id="proposal" class="hidden adventure">
+  <div class="kicker">one very important question</div>
+  <img class="gif" src="https://media.tenor.com/oCChIxM1ZlkAAAAM/milk-mocha-bear.gif" alt="Two bears hugging">
+  <h2 class="heading">Will you marry me? 💍</h2>
+  <p class="sub">I have one little question, and all my heart is waiting for your answer.</p>
+  <div class="proposal-actions" id="proposalActions">
+   <button class="btn" id="marryYes">YES! 💖</button>
+   <button class="btn" id="marryNo" style="background:#a99aa0">No😭</button>
+  </div>
+  <img class="reaction" id="proposalCry" src="https://media1.tenor.com/m/F40hevDcA7IAAAAd/happy-crying.gif" alt="Crying kitty">
+  <p class="error" id="proposalMessage" aria-live="polite"></p>
+ </section>
+
+ <section id="optionTwo" class="hidden adventure">
+  <div class="kicker">special delivery from the sky</div>
+  <img class="option-kiss" src="https://media.tenor.com/NexPoM-JeNEAAAAj/brown-cute-love-kiss.gif" alt="White and brown bears kissing">\n
+  <h2 class="heading">A message is on its way! ✈️</h2>
+  <p class="sub">Your very own little love delivery. Tap the parachute package three times to open it🎇🎇.</p>
+  <div class="plane-scene" id="planeScene"><div class="plane">✈️</div><button class="drop" id="dropPackage" aria-label="Tap the dropped package">🎁</button></div>
+  <p class="tap-note" id="dropCount">Waiting for delivery…</p>
+  <div class="letter hidden" id="airLetter">
+   <p>My Love, MY Aanya,</p>
+   <p>If I could send you one thing with this little plane, it would be a reminder that you are loved more than you know. I wish I could collect every beautiful moment with you and keep them safe forever.</p>
+   <p>You're my favourite hello, my hardest goodbye, and the person I want beside me through all the adventures still waiting for us. Every second without you feels like a whole century, and every second with you feels like times running
+    faster than light, I LOVEE YOUU, MUUAAHHH💋💋  </p>
+   <p class="letter-sign">With all my love ♡ YOUR -Kunal</p>
+  </div>
+  <p class="tap-note hidden" id="airLetterHint">Tap the letter once you've read it 💌</p>
+  <div id="bunnyPrompt" class="hidden">
+   <p class="sub">Psst… this little bunny has something to show you.</p>
+   <button class="bunny-button" id="deliveryBunny" aria-label="Click the bunny">🐰</button>
+   <p class="tap-note">Click the bunny to continue ♡</p>
+  </div>
+ </section>
+
+ <section id="optionThree" class="hidden adventure">
+  <div class="kicker">a garden full of love</div>
+  <img class="option-kiss" src="https://media1.tenor.com/m/7LaPA18GJ6EAAAAd/cat-kiss.gif" alt="Two cartoon cats sharing a kiss">\n
+  <h2 class="heading">A little rose garden for you 🌹</h2>
+  <p class="sub">Among all these petals, one has a message. Find the one asking you to click.</p>
+  <div class="rose-stage" id="roseStage">
+   <button class="petal special" id="specialPetal" aria-label="Click the special petal">🌹<span style="display:block;font:600 10px 'DM Sans';color:#a34e6d">CLICK ME</span></button>
+  </div>
+  <div id="loveQuestion" class="hidden">
+   <img class="gif" src="https://media1.tenor.com/m/9hWwNerf-vgAAAAd/kiss.gif" alt="Cute cat couple">
+   <h2 class="heading">Do you love me? 🥺</h2>
+   <p class="sub">Choose carefully… OKKIE👉👈.</p>
+   <div class="proposal-actions" id="loveActions">
+    <button class="btn" id="loveYes">YES, obviously! 💗</button>
+    <button class="btn runaway" id="loveNo" style="background:#a99aa0">No</button>
+   </div>
+  </div>
+ </section>
+
+ <section id="loveFinal" class="hidden adventure love-screen">
+  <div class="kicker">the easiest truth in the world</div>
+  <div class="bunny-row"><span>🐰</span><span>💗</span><span>🐇</span></div>
+  <h1 class="love-title">I LOVE YOU!</h1>\n  <h2 class="mrs-title">MRS ARORA 💍</h2>\n  <img class="final-kiss" src="https://media1.tenor.com/m/396F_Tw2aRQAAAAd/love-heart.gif" alt="Cute couple kissing">
+  <p class="sub">I LOVE YOU MORE THAN I LOVE MYSELF, THE I DAY I MET YOU I FELT THIS UNUSUAL FEELING THAT SHE'S THE ONE. I LOVEE  YOUU MY JAAN💕💖💖❤💞</p>
+  <div class="bunny-row"><span>🐇</span><span>💕</span><span>🐰</span></div>
+  <p class="tiny">Forever and always, just us ♡</p>
+ </section>
+
+</main>
+<script>
+// PERSONALISE THESE WHEN YOU'RE READY:
+const SECRET_PASSWORD = '2604';
+const QUESTIONS = [
+  { question: 'When did we first meet?', hint: 'Come on, Tushi. You remember, right? ♡', answers: ['NOVEMBER 3'], correct: 'NOVEMBER 3' }
+];
+
+const gate = document.getElementById('gate');
+const quiz = document.getElementById('quiz');
+const choices = document.getElementById('choices');
+const passwordForm = document.getElementById('passwordForm');
+const passwordInput = document.getElementById('password');
+const bearReaction = document.getElementById('bearReaction');
+const passwordMessage = document.getElementById('passwordMessage');
+const questionText = document.getElementById('questionText');
+const questionHint = document.getElementById('questionHint');
+const questionCount = document.getElementById('questionCount');
+const answerForm = document.getElementById('answerForm');
+const typedAnswer = document.getElementById('typedAnswer');
+const sadCat = document.getElementById('sadCat');
+const answerMessage = document.getElementById('answerMessage');
+let currentQuestion = 0;
+
+passwordForm.addEventListener('submit', (event) => {
+  event.preventDefault();
+  if (passwordInput.value.trim().toLowerCase() === SECRET_PASSWORD.toLowerCase()) {
+    gate.classList.add('hidden'); quiz.classList.remove('hidden'); renderQuestion();
+  } else {
+    bearReaction.classList.remove('show'); void bearReaction.offsetWidth; bearReaction.classList.add('show');
+    passwordMessage.textContent = 'Hehe… that is not the secret password. Try again! 🐻';
+    passwordInput.value = ''; passwordInput.focus();
+  }
+});
+
+function renderQuestion() {
+  const q = QUESTIONS[currentQuestion];
+  questionCount.textContent = `Question ${currentQuestion + 1} of ${QUESTIONS.length}`;
+  questionText.textContent = q.question;
+  questionHint.textContent = q.hint || 'Think carefully, sweetheart ♡';
+  answerMessage.textContent = '';
+  sadCat.classList.remove('show');
+  typedAnswer.value = '';
+  typedAnswer.focus();
+}
+answerForm.addEventListener('submit', (event) => {
+  event.preventDefault();
+  checkAnswer(typedAnswer.value);
+});
+function checkAnswer(answer) {
+  const q = QUESTIONS[currentQuestion];
+  // Add acceptable alternatives in q.answers, e.g. ['14 February', 'February 14', '14/02'].
+  const acceptedAnswers = [q.correct, ...(q.answers || [])]
+    .filter(Boolean)
+    .map(value => value.trim().toLocaleLowerCase());
+  const normalise = value => value.trim().toLocaleLowerCase().replace(/\s+/g, ' ');
+  if (acceptedAnswers.some(value => normalise(value) === normalise(answer))) {
+    currentQuestion++;
+    if (currentQuestion < QUESTIONS.length) {
+      renderQuestion();
+    } else {
+      quiz.classList.add('hidden');
+      choices.classList.remove('hidden');
+    }
+  } else {
+    sadCat.classList.remove('show'); void sadCat.offsetWidth; sadCat.classList.add('show');
+    answerMessage.textContent = 'Nooooo 😭 try again, you can do it!';
+    typedAnswer.select();
+  }
+}
+
+
+const allScreens = [gate, quiz, choices, ...['optionOne','proposal','optionTwo','optionThree','loveFinal'].map(id=>document.getElementById(id))];
+function showScreen(target){
+  allScreens.forEach(section=>section.classList.add('hidden'));
+  target.classList.remove('hidden');
+  target.classList.remove('adventure'); void target.offsetWidth; target.classList.add('adventure');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function showLove(){
+  showScreen(document.getElementById('loveFinal'));
+  const bits=['💗','💕','♡','🌸','✨','🐰'];
+  for(let i=0;i<34;i++){
+    const el=document.createElement('span');el.className='confetti';el.textContent=bits[Math.floor(Math.random()*bits.length)];
+    el.style.left=Math.random()*100+'vw';el.style.animationDelay=Math.random()*2+'s';el.style.fontSize=(14+Math.random()*20)+'px';
+    document.body.appendChild(el);setTimeout(()=>el.remove(),6500);
+  }
+}
+document.querySelectorAll('.option').forEach(button=>{
+  button.addEventListener('click',()=>{
+    const choice=button.dataset.choice;
+    if(choice==='1')showScreen(document.getElementById('optionOne'));
+    if(choice==='2')showScreen(document.getElementById('optionTwo'));
+    if(choice==='3')showScreen(document.getElementById('optionThree'));
+  });
+});
+
+// Option 1: unfold, then burn the letter to reveal the proposal.
+const letterOne=document.getElementById('letterOne');
+let letterOneOpened=false,letterOneBurned=false;
+function openOrBurnLetter(){
+  if(!letterOneOpened){letterOneOpened=true;letterOne.classList.add('open');document.getElementById('letterOneHint').textContent='Tap again when you have read your letter ♡';}
+  else if(!letterOneBurned){letterOneBurned=true;letterOne.classList.add('burning');document.getElementById('letterOneHint').textContent='✨';setTimeout(()=>showScreen(document.getElementById('proposal')),1400);}
+}
+letterOne.addEventListener('click',openOrBurnLetter);
+letterOne.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openOrBurnLetter();}});
+document.getElementById('marryYes').addEventListener('click',showLove);
+document.getElementById('marryNo').addEventListener('click',()=>{
+  const no=document.getElementById('marryNo'),cry=document.getElementById('proposalCry');
+  cry.classList.add('show');document.getElementById('proposalMessage').textContent='Awww, my heart! 😿 Give that another thought?';
+  no.classList.add('no-burn');setTimeout(()=>{no.remove();document.getElementById('proposalMessage').textContent='Will you marry me? 🥺';},1350);
+});
+
+// Option 2: repeated package taps, read letter, wind carries it away, bunny opens the finale.
+let drops=0,packageOpened=false;
+const dropPackage=document.getElementById('dropPackage');
+dropPackage.addEventListener('click',()=>{
+  if(packageOpened)return;
+  drops++;dropPackage.classList.remove('wiggle');void dropPackage.offsetWidth;dropPackage.classList.add('wiggle');
+  document.getElementById('dropCount').textContent=`Opening your delivery… ${drops}/3`;
+  if(drops>=3){
+    packageOpened=true;dropPackage.classList.add('hidden');
+    const letter=document.getElementById('airLetter'),hint=document.getElementById('airLetterHint');
+    letter.classList.remove('hidden');letter.style.maxHeight='520px';letter.style.opacity='1';letter.style.padding='24px 22px';
+    hint.classList.remove('hidden');document.getElementById('dropCount').textContent='Your letter has arrived 💌';
+  }
+});
+document.getElementById('airLetter').addEventListener('click',()=>{
+  const letter=document.getElementById('airLetter');
+  if(letter.classList.contains('wind-away'))return;
+  letter.classList.add('wind-away');document.getElementById('airLetterHint').textContent='Away it goes…';
+  setTimeout(()=>document.getElementById('bunnyPrompt').classList.remove('hidden'),1350);
+});
+document.getElementById('deliveryBunny').addEventListener('click',showLove);
+
+// Option 3: falling rose petals and a mischievous No button.
+const roseStage=document.getElementById('roseStage');
+for(let i=0;i<24;i++){
+  const petal=document.createElement('span');petal.className='petal';petal.textContent='🌸';
+  petal.style.left=Math.random()*95+'%';petal.style.animationDelay=(Math.random()*5)+'s';petal.style.animationDuration=(3.5+Math.random()*3)+'s';
+  roseStage.appendChild(petal);
+}
+document.getElementById('specialPetal').addEventListener('click',()=>{
+  roseStage.classList.add('hidden');document.getElementById('loveQuestion').classList.remove('hidden');
+});
+const loveNo=document.getElementById('loveNo');
+function dodgeNo(){
+  const area=document.getElementById('loveActions').getBoundingClientRect();
+  const maxX=Math.max(0,area.width-loveNo.offsetWidth),maxY=42;
+  loveNo.style.position='relative';loveNo.style.left=(Math.random()*maxX-maxX/2)+'px';loveNo.style.top=(Math.random()*maxY-maxY/2)+'px';
+}
+loveNo.addEventListener('pointerenter',dodgeNo);
+loveNo.addEventListener('click',e=>{e.preventDefault();dodgeNo();});
+loveNo.addEventListener('touchstart',e=>{e.preventDefault();dodgeNo();},{passive:false});
+document.getElementById('loveYes').addEventListener('click',showLove);
+
+</script>
+</body>
+</html>
